@@ -1,17 +1,18 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/canary.properties"
+hash = "fe7d19e2349fc582109e0e559807a2a680bf1c08827ed8b68db97da286395b69"
+
+[[files]]
 file = "config/citresewn.json"
 hash = "fc9ad2ee1bb101d5de84f770f2d2641dc1eb0b73b767917fe858389659af6c68"
 preserve = true
 
 [[files]]
-file = "log.txt"
-hash = "605c9e725ced94c116e5606a53e5cf8707c9c0c20ff4428adb05a3bc6534a690"
-
-[[files]]
-file = "log2.txt"
-hash = "5d825201aa675750c9331160a899a4b9c4e2e8a893c96da79a9903ea5df953b8"
+file = "config/embeddium-options.json"
+hash = "f61e66e138df59c12f9bc44a1ebd766838eac585dc8777e2a411de13d2a76af2"
+preserve = true
 
 [[files]]
 file = "mods/animatica.pw.toml"
@@ -21,6 +22,11 @@ metafile = true
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
 hash = "64a244469b7ce7be7e6ceabedd69d17e573a0b92d6e29c661fc6c490afa965d8"
+metafile = true
+
+[[files]]
+file = "mods/canary.pw.toml"
+hash = "14481081a9e233f4ba57df8a77ce028184818143eae1c73b60749ea482c912e9"
 metafile = true
 
 [[files]]
@@ -55,6 +61,11 @@ metafile = true
 [[files]]
 file = "mods/ebe.pw.toml"
 hash = "c9102ad224c1496927d326707ee2cd2a2cfd6f278f05e23a19aa45395306daf6"
+metafile = true
+
+[[files]]
+file = "mods/embeddium.pw.toml"
+hash = "5ec0c37f3f4ad07a40c10376668bca80334ddb7ad2bab06eb4de8f7aac339c8e"
 metafile = true
 
 [[files]]
@@ -110,6 +121,11 @@ metafile = true
 [[files]]
 file = "mods/nuit.pw.toml"
 hash = "329335dea58d3cd0b4adbf14a62b7b09dc94d3e1823a01a2701ecfe87a722ffa"
+metafile = true
+
+[[files]]
+file = "mods/rubidium-extra.pw.toml"
+hash = "817b4a47826bd99c69957fe07131d5704984f89fec96287cdc20c6fbe46100cf"
 metafile = true
 
 [[files]]
