@@ -15,6 +15,11 @@ hash = "f61e66e138df59c12f9bc44a1ebd766838eac585dc8777e2a411de13d2a76af2"
 preserve = true
 
 [[files]]
+file = "config/oculus.properties"
+hash = "af3f8f856fad277045444488b349f4af34923624f496841aa674366fb2cddfcf"
+preserve = true
+
+[[files]]
 file = "mods/animatica.pw.toml"
 hash = "e94fd2f80b6029f19fb0c68d5bbf443a21645af0d668c5a544e3b3f23508fb61"
 metafile = true
@@ -124,6 +129,11 @@ hash = "329335dea58d3cd0b4adbf14a62b7b09dc94d3e1823a01a2701ecfe87a722ffa"
 metafile = true
 
 [[files]]
+file = "mods/oculus.pw.toml"
+hash = "f83b253ca6a8e6f2f847952704da0e1fb00e65cbb10b7c9cb15d1a1780618da0"
+metafile = true
+
+[[files]]
 file = "mods/rubidium-extra.pw.toml"
 hash = "817b4a47826bd99c69957fe07131d5704984f89fec96287cdc20c6fbe46100cf"
 metafile = true
@@ -146,4 +156,19 @@ preserve = true
 [[files]]
 file = "resourcepacks/drehmal-resource-pack.pw.toml"
 hash = "0e92b64bac15c2adfa58e9b1bf8f0a4567388d558d2eb673cb26499ed4a4c40b"
+metafile = true
+
+[[files]]
+file = "shaderpacks/BSL_v10.1.9.zip.txt"
+hash = "ee4e548d98347e89b09eb9a51cc104be9d759c3adfc93d63cb1035de1b070714"
+preserve = true
+
+[[files]]
+file = "shaderpacks/bsl-shaders.pw.toml"
+hash = "d8818f61290c3c9dfec723e8505ee24c8952437b3c3f02a0628350286cf5ae20"
+metafile = true
+
+[[files]]
+file = "shaderpacks/sildurs-enhanced-default-shaders.pw.toml"
+hash = "9c6b376b531271a27fe065db9dd9c12ea703748af8c4aec4d525b4ae533156f4"
 metafile = true

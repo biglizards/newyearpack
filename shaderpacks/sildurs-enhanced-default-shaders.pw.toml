@@ -1,0 +1,13 @@
+name = "Sildur's Enhanced Default Shaders"
+filename = "Sildur's Enhanced Default v1.21 Fancy.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/2jvH1Rcl/versions/JkVi5tNK/Sildur%27s%20Enhanced%20Default%20v1.21%20Fancy.zip"
+hash-format = "sha512"
+hash = "0e6413bd1dd2c8323bde6abcf4404ab6a4a8697b1575f2a5d38226f8e194627404447ad1bfa89e805defbe2d28157ba04d41e093c9b05f8ad29342d264a383ce"
+
+[update]
+[update.modrinth]
+mod-id = "2jvH1Rcl"
+version = "JkVi5tNK"
