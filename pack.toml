@@ -1,4 +1,4 @@
-name = "Newyearpack"
+name = "Drehmal (Forge + Connector port)"
 author = "various"
 version = "0.0.1"
 pack-format = "packwiz:1.1.0"
@@ -6,8 +6,8 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "314f9d32a652c1fb10253a9d29fc3954b9a51ff332fc0b68421707c6ade54101"
+hash = "dec25ae1c2b83070e46cdb9ad4b42930723aa7e229a4b48e5cceabce221aadf6"
 
 [versions]
-minecraft = "1.21.1"
-neoforge = "21.1.268"
+forge = "47.4.28"
+minecraft = "1.20.1"

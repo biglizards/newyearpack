@@ -1,0 +1,8 @@
+name = "Drehmal Resource Pack"
+filename = "Drehmal Resource Pack v2.2.2f.zip"
+side = "both"
+
+[download]
+url = "https://www.drehmal.net/_files/archives/a539b0_c4fdf77a5ea3495d80466bd940b832ae.zip"
+hash-format = "sha256"
+hash = "6f72df4678c136d4ecf48a4b4b470aec0badfb67c026bfe171c63eb7e38f170b"

@@ -1,0 +1,8 @@
+name = "WI Zoom"
+filename = "WI-Zoom-1.6-MC1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/o7DitHWP/versions/bp1VnPr8/WI-Zoom-1.6-MC1.20.1.jar"
+hash-format = "sha256"
+hash = "989d5653dfec7a1b355d62ceb2fb7c6c2ce5b6a912934f6b8c891c7d3d270d59"
