@@ -25,11 +25,6 @@ hash = "e94fd2f80b6029f19fb0c68d5bbf443a21645af0d668c5a544e3b3f23508fb61"
 metafile = true
 
 [[files]]
-file = "mods/c2me-fabric.pw.toml"
-hash = "64a244469b7ce7be7e6ceabedd69d17e573a0b92d6e29c661fc6c490afa965d8"
-metafile = true
-
-[[files]]
 file = "mods/canary.pw.toml"
 hash = "14481081a9e233f4ba57df8a77ce028184818143eae1c73b60749ea482c912e9"
 metafile = true
@@ -150,7 +145,7 @@ metafile = true
 
 [[files]]
 file = "mods/wi-zoom.pw.toml"
-hash = "91deb531b5d24f54b1e871aac5f17e7554d88f68b506ee97e3fbcc27b6cf72c8"
+hash = "4b88a8d78afccd8d5db2fe27e835a5526bd3255af0209f788dc1525b60ee1e84"
 metafile = true
 
 [[files]]
@@ -160,7 +155,7 @@ preserve = true
 
 [[files]]
 file = "resourcepacks/drehmal-resource-pack.pw.toml"
-hash = "0e92b64bac15c2adfa58e9b1bf8f0a4567388d558d2eb673cb26499ed4a4c40b"
+hash = "605eb003000fbc5ddd7f25ea7ffd91c4df4c4f2838245a942b253ed62afaadba"
 metafile = true
 
 [[files]]

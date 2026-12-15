@@ -1,6 +1,6 @@
 name = "WI Zoom"
 filename = "WI-Zoom-1.6-MC1.20.1.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/o7DitHWP/versions/bp1VnPr8/WI-Zoom-1.6-MC1.20.1.jar"

@@ -1,6 +1,6 @@
 name = "Drehmal Resource Pack"
 filename = "Drehmal Resource Pack v2.2.2f.zip"
-side = "both"
+side = "client"
 
 [download]
 url = "https://www.drehmal.net/_files/archives/a539b0_c4fdf77a5ea3495d80466bd940b832ae.zip"
